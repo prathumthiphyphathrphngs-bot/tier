@@ -1,0 +1,11 @@
+name: TierPlugin
+version: '1.5'
+main: me.tier.TierPlugin
+api-version: '1.21'
+commands:
+  tier:
+    description: ดูหรือตั้งเทีย
+    usage: "/tier toggle | /tier <ผู้เล่น> | /tier set <ผู้เล่น> <โหมด> <เทีย> | /tier remove <ผู้เล่น> <โหมด>"
+permissions:
+  tier.admin:
+    default: op
